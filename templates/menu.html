@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cardápio da Semana</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <h1>📋 Cardápio da Semana</h1>
+    </div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/menu/">Cardápio</a>
+        <a href="/horarios/">Horários</a>
+        <a href="/contato/">Contato</a>
+    </nav>
+
+    <div class="menu-container">
+        {% for dia, pratos in cardapio.items %}
+        <div class="dia-cardapio">
+            <h3>{{ dia|capfirst }}-feira</h3>  <!-- CORRIGIDO: capfirst em vez de capitalize -->
+            <ul>
+                {% for prato in pratos %}
+                <li>{{ prato }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

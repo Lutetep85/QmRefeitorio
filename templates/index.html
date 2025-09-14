@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <title>Refeitório da Empresa</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <h1>🍽️ Refeitório Corporativo</h1>
+        <p>Serviço de alimentação para colaboradores</p>
+    </div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/menu">Cardápio da Semana</a>
+        <a href="/horarios">Horários</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <div class="menu-container">
+        <h2>Bem-vindo ao Refeitório</h2>
+        <p>Oferecemos refeições balanceadas e nutritivas para todos os colaboradores.</p>
+        
+        <h3>Serviços Disponíveis:</h3>
+        <ul>
+            <li>Almoço: 11:30 - 14:00</li>
+            <li>Jantar: 18:00 - 20:00</li>
+            <li>Lanches durante todo o dia</li>
+        </ul>
+    </div>
+</body>
+</html>

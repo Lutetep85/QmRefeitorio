@@ -1,0 +1,40 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Horários</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <h1>⏰ Horários de Funcionamento</h1>
+    </div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/menu">Cardápio</a>
+        <a href="/horarios">Horários</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <div class="menu-container">
+        <h2>Horários do Refeitório</h2>
+        
+        <h3>Segunda a Sexta:</h3>
+        <ul>
+            <li><strong>Café da Manhã:</strong> 7:00 - 9:00</li>
+            <li><strong>Almoço:</strong> 11:30 - 14:00</li>
+            <li><strong>Lanches:</strong> 15:00 - 17:00</li>
+            <li><strong>Jantar:</strong> 18:00 - 20:00</li>
+        </ul>
+
+        <h3>Sábados:</h3>
+        <ul>
+            <li><strong>Almoço:</strong> 12:00 - 14:00</li>
+        </ul>
+
+        <h3>Domingos e Feriados:</h3>
+        <p>Fechado</p>
+    </div>
+</body>
+</html>
