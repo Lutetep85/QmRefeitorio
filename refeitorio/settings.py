@@ -25,12 +25,13 @@ SECRET_KEY = 'django-insecure-j@g^anu-x-@p%vg=f+w9utfl42p+g)42*p+0q6$@sn%zv(s&f0
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['192.168.18.100', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['0.0.0.0', 'localhost', '127.0.0.1', '192.168.18.105']
 
 
 # Application definition
 
 INSTALLED_APPS = [
+    'jazzmin',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -121,3 +122,32 @@ STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+JAZZMIN_SETTINGS = {
+    "custom_css": "css/admin.css",
+    "site_logo": "images/logorefquimicoilred.png",
+    "login:logo": "images/logorefquimicoilred.png",
+    "site_title": "Quimicoil Refeitório",
+    "site_header": "Gestão do Refeitório",
+    "site_brand": "Refeitório da Empresa",
+    "welcome_sign": "Bem-vindo ao painel do Refeitório",
+    "copyright": "© 2025 Quimicoil, Lda",
+    "site_logo_classes": "img-circle img-sm",  # ou img-fluid img-sm
+
+    "icons": {
+        # Meus Models
+        "refeitorioapp.Cardapio": "fas fa-utensils",
+        "refeitorioapp.Prato": "fas fa-drumstick-bite",
+        "refeitorioapp.CategoriaPrato": "fa fa-sort",
+        "refeitorioapp.Avaliacao": "fa fa-star",
+
+        #Apps built-in do Django
+        "auth.Group": "fas fa-users", 
+        "auth.User": "fas fa-user",
+        "admin.LogEntry": "fas fa-fille-alt",
+    },
+
+}
+
+MEDIA_URL = "/media/"
+MEDIA_ROOT = BASE_DIR / "media"

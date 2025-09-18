@@ -16,7 +16,9 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from refeitorioapp.views import home, menu, horarios, contato
+from refeitorioapp.views import home, menu, horarios, contato, cardapio_atual, administracao, sugerir_prato
+from django.conf import settings
+from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -25,4 +27,11 @@ urlpatterns = [
     path('menu/', menu, name='menu'),
     path('horarios/', horarios, name='horarios'),
     path('contato/', contato, name='contato'),
+    path('administracao/', administracao, name='Administração'),
+    path('cardapio/', cardapio_atual, name='cardapio_atual'),
+    path('sugerir-prato/', sugerir_prato, name='sugerir_prato'),
 ]
+
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
